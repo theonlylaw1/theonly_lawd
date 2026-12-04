@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Web</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #222;
+        }
+
+        header,
+        section {
+            padding: 24px;
+        }
+
+        header {
+            background: #f2f2f2;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        nav a {
+            color: #0056b3;
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .about-content > section {
+            flex: 1;
+        }
+
+        .about-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        form {
+            display: grid;
+            gap: 10px;
+            max-width: 600px;
+        }
+
+        input,
+        textarea,
+        select,
+        button {
+            padding: 10px;
+            font: inherit;
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        video {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 700px) {
+            .about-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Dev Web</h1>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#courses">Courses</a>
+            <a href="#students">Students</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ABOUT -->
+    <section class="about-content">
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+    This project was developed by 100-level Information Technology students as part of our practical learning experience and academic development. It was successfully completed through teamwork, cooperation, and collaboration, with different sections and responsibilities assigned to individual team members. Each member was responsible for carrying out their assigned tasks, contributing creative ideas, sharing knowledge, and applying their individual skills to ensure the successful completion of the website.
+
+    Throughout the development process, we worked together to plan, design, and build the website, making sure that each section was properly organized and connected to create a complete and functional project. We also faced certain challenges along the way, which helped us improve our ability to think critically, communicate effectively, and find solutions to problems as a team.
+
+    Through this project, we gained valuable practical knowledge and experience in web development, particularly in the use of HTML and CSS. We also developed a better understanding of website structure, design, layout, and the importance of creating a user-friendly interface. In addition, the project strengthened our teamwork, time management, communication, creativity, and problem-solving skills.
+
+    Overall, the final website represents our combined efforts, dedication, creativity, and commitment to learning. It reflects the knowledge and technical skills we have acquired as Information Technology students and demonstrates our ability to apply what we have learned in class to a practical project. This experience has also provided us with a strong foundation for future learning and more advanced projects in the field of Information Technology.
+            </p>
+        </section>
+
+        <section class="about-image">
+            <img src="Desktop/my website/the only law.jpg" alt="The Law">
+        </section>
+
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <h2>Services</h2>
+
+        <ul>
+            <li>Web Design</li>
+            <li>Graphic Design</li>
+            <li>Content Writing</li>
+            <li>Video Editing</li>
+            <li>Photography</li>
+            <li>Digital Marketing</li>
+            <li>Social Media Management</li>
+            <li>SEO Optimization</li>
+            <li>App Development</li>
+            <li>Software Development</li>
+            <li>UI/UX Design</li>
+            <li>Brand Identity Design</li>
+            <li>Logo Design</li>
+            <li>Copywriting</li>
+            <li>Email Marketing</li>
+            <li>Business Consulting</li>
+            <li>Virtual Assistance</li>
+            <li>Data Entry</li>
+            <li>Data Analysis</li>
+            <li>IT Support</li>
+            <li>Cybersecurity</li>
+            <li>Cloud Computing</li>
+            <li>Website Maintenance</li>
+            <li>E-commerce Development</li>
+            <li>Mobile App Development</li>
+            <li>Animation</li>
+
+        </ul>
+
+        <video controls width="640">
+            <source src="Desktop/my website/Classhub Beta.mp4" type="video/mp4">
+            Your browser does not support the video element.
+        </video>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" >
+        <h2>Courses</h2>
+
+        <ol class="courses-list">
+            <li>MTH101</li>
+            <li>PHY101</li>
+            <li>COS101</li>
+            <li>COSC107</li>
+            <li>GST111</li>
+            <li>BU-GST101</li>
+            <li>Mathematics</li>
+            <li>English Language</li>
+            <li>Physics</li>
+            <li>Chemistry</li>
+            <li>Biology</li>
+            <li>Computer Science</li>
+
+        </ol>
+    </section>
+
+    <!-- STUDENTS -->
+    <section id="students" >
+        <h2>Meet Our Team Members</h2>
+
+        <section class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">S/N</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Matric Number</th>
+                        <th scope="col">Department</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Oyediran Moyosola Elizabeth</td>
+                        <td>26/2525</td>
+                        <td>Information Tech</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Lawrence Tobit</td>
+                        <td>26/0382</td>
+                        <td>Information Tech</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Ugwu kenechukwu Godspower</td>
+                        <td>26/2526</td>
+                        <td>Information Tech</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Akinsipe-Davies Ayomikun</td>
+                        <td>26/3183</td>
+                        <td>Information Tech</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Taiwo Amir Olayinka</td>
+                        <td>26/2595</td>
+                        <td>Information Tech</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Ukachukwu Emmanuel Jacobs</td>
+                        <td>26/1321</td>
+                        <td>Information Tech</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Onadeko Oluwatumininu Pamela</td>
+                        <td>26/2187</td>
+                        <td>Information Tech</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Oduwole Ayomide</td>
+                        <td>26/3174</td>
+                        <td>Information Tech</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <label for="fullName">Full Name</label>
+            <input
+                id="fullName"
+                name="fullName"
+                type="text"
+                placeholder="Your Name"
+                required
+            >
+
+            <label for="email">Email</label>
+            <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <label for="message">Message</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message"
+                required
+            ></textarea>
+
+            <label class="checkbox-label">
+                <input type="checkbox" name="agree" required>
+                I agree to the terms and conditions.
+            </label>
+
+            <button type="submit">Submit</button>
+
+            <label for="course-select">Choose a Course:</label>
+
+            <select id="course-select" name="course">
+                <option value="">Select a course</option>
+                <option value="IT">Information Technology</option>
+                <option value="CS">Computer Science</option>
+                <option value="SE">Software Engineering</option>
+                <option value="CY">Cyber Security</option>
+            </select>
+        </form>
+    </section>
+</body>
+</html>
+   
